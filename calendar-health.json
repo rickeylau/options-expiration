@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-02T07:16:48+00:00",
+  "calendar_url": "https://raw.githubusercontent.com/rickeylau/options-expiration/main/options-expiration.ics",
+  "sha256": "8d42b55eeded545c6aaca7fbbade33ccc8fa00af5d356dbae514c0d9572eadcd",
+  "event_count": 103,
+  "unique_uid_count": 103,
+  "events_today_or_later": 58,
+  "first_event_date": "2026-01-15",
+  "last_event_date": "2027-12-31",
+  "status": "ok",
+  "warnings": []
+}
